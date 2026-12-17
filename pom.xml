@@ -19,7 +19,6 @@
 	</properties>
 	<modules>
 		<module>order-service</module>
-		<module>customer-service</module>
 		<module>admin-server</module>
 	</modules>
 </project>
